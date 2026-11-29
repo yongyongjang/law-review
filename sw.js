@@ -1,4 +1,4 @@
-const CACHE = "lawreview-0723497cd8";
+const CACHE = "lawreview-03a5b6c3c0";
 const FILES = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "favicon.ico"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
